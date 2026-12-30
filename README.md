@@ -36,11 +36,14 @@ git clone https://github.com/weinterest/viral-bgm-cinema-edit.git "$HOME\.agents
 git clone https://github.com/weinterest/viral-bgm-cinema-edit.git ~/.gemini/config/skills/viral-bgm-cinema-edit
 ```
 
-#### 方式 C：豆包电脑端（工作任务模式）
-1. 本地 `git clone` 该私有库后，打开豆包电脑端 → 左侧 **「技能 / 我的技能」** → **「新建 / 上传技能」**，将文件夹拖入保存；
-2. 切换到 **「工作任务」** 模式，调用 `viral-bgm-cinema-edit` 即可自动执行全流程剪辑。
+#### 方式 C：CLI 一键安装（支持 `npx skills` 的 Agent 工具）
+```bash
+npx skills add weinterest/viral-bgm-cinema-edit
+```
 
-> 注：本仓库为 **Private 私有库**，在其他设备首次克隆需先登录 GitHub（如 `gh auth login` 或配置 PAT/SSH）。
+#### 方式 D：豆包电脑端（工作任务模式）
+1. 在豆包电脑端切换至 **「工作任务」** 模式，直接发送：`帮我安装 https://github.com/weinterest/viral-bgm-cinema-edit`；
+2. 或本地 `git clone` 后，在左侧 **「技能 / 我的技能 → 新建 / 上传技能」** 拖入文件夹保存即可调用。
 
 ---
 
