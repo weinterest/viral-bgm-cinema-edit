@@ -1,0 +1,90 @@
+{
+  "project_name": "trending_bgm_cinema_pack",
+  "workspace": ".",
+  "fps": 30,
+  "aspect": "9:16",
+  "allow_cross_episode": false,
+  "min_sources_per_episode": 6,
+  "font_dirs": [],
+  "episodes": {
+    "ep01": {
+      "locked": false,
+      "platform": "抖音",
+      "aspect": "9:16",
+      "output_name": "01_抖音爆款_枪火_港片西装暴力美学卡点_1080P_9x16竖屏.mp4",
+      "title": "枪火",
+      "artist": "宝石Gem",
+      "subtitle": "港片影史枪战与动作封神名场面 · 高燃卡点",
+      "tag": "DOUYIN HOT · 港片封神",
+      "style_preset": "hk_noir",
+      "drop_text": "针 锋 相 对",
+      "drop_sub": "HONG KONG ACTION CINEMA",
+      "music_label": "枪火 · 宝石Gem",
+      "bgm": {
+        "name": "01_qianghuo_gem",
+        "source": "https://www.bilibili.com/video/BVxxxxxxxxxx",
+        "start_sec": 11.5,
+        "duration": 36.0,
+        "drop_sec": 4.3,
+        "fade_in": 0.15,
+        "fade_out": 1.2,
+        "lufs": -14.0
+      },
+      "acts": [
+        [4.32,  3, 1.35],
+        [16.30, 3, 1.25],
+        [29.80, 2, 0.90],
+        [36.00, 3, 1.40]
+      ],
+      "clips": [
+        { "name": "xiaomage",    "source": "BV1CX4y1P734" },
+        { "name": "rooftop",     "source": "BV1bs411574P" },
+        { "name": "gunmontage",  "source": "BV1qp4y1X7Ms" },
+        { "name": "policestory", "source": "BV1r34y1f7Ty" },
+        { "name": "qianghuo",    "source": "/path/to/local/ep01_qianghuo.mp4" },
+        { "name": "shapolang",   "source": "/path/to/local/ep01_shapolang.mp4" }
+      ],
+      "storyboard": [
+        [0,  null,                 "none"],
+        [1,  null,                 "clean_cut"],
+        [2,  [0.0, 0.14, 0.0, 0.0], "drop_boom"],
+        [3,  null,                 "soft_flash"],
+        [4,  null,                 "whip_left"],
+        [5,  null,                 "snap_zoom"],
+        [6,  null,                 "dissolve"]
+      ]
+    },
+    "ep02_baseline_example": {
+      "locked": true,
+      "comment": "Already accepted deliverable — pipeline strictly skips it and blocks clip overlap.",
+      "clips": [
+        { "name": "accepted_clip_a", "path": "assets/clips/ep02_clip_a.mp4" }
+      ]
+    },
+    "ep03_vertical_example": {
+      "locked": false,
+      "platform": "TikTok / 抖音竖屏",
+      "aspect": "9:16",
+      "output_name": "03_竖屏爆款_星光追梦_1080P.mp4",
+      "title": "Anything Could Happen",
+      "artist": "Ellie Goulding",
+      "subtitle": "2027 INTRO · 二次元封神追光名场面",
+      "tag": "TIKTOK VIRAL · 2027 INTRO",
+      "style_preset": "starlight_dream",
+      "drop_text": "HELLO 2027",
+      "drop_sub": "ANYTHING COULD HAPPEN",
+      "music_label": "Anything Could Happen · Ellie Goulding",
+      "bgm": {
+        "name": "05_anything_could_happen",
+        "source": "/path/to/local/05_anything_could_happen.wav",
+        "start_sec": 50.0,
+        "duration": 31.5,
+        "drop_sec": 7.5,
+        "fade_in": 0.25,
+        "fade_out": 1.4
+      },
+      "clips": [],
+      "storyboard": []
+    }
+  }
+}

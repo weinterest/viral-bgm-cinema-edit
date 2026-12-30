@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+work/
+output/
+qc/
+assets/
+*.tmp.mp4
+*.vid.mp4
+*.ffmpeg.log
